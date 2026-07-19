@@ -146,7 +146,7 @@
             BtnClear.FlatAppearance.MouseOverBackColor = Color.Transparent;
             BtnClear.FlatStyle = FlatStyle.Flat;
             BtnClear.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            BtnClear.ForeColor = Color.White;
+            BtnClear.ForeColor = Color.ForestGreen;
             BtnClear.Location = new Point(441, 292);
             BtnClear.Name = "BtnClear";
             BtnClear.Size = new Size(289, 54);
@@ -154,6 +154,7 @@
             BtnClear.TabIndex = 9;
             BtnClear.Text = "Limpiar";
             BtnClear.UseVisualStyleBackColor = false;
+            BtnClear.Click += BtnClear_Click;
             // 
             // BtnCountVowels
             // 
@@ -163,7 +164,7 @@
             BtnCountVowels.FlatAppearance.MouseOverBackColor = Color.Transparent;
             BtnCountVowels.FlatStyle = FlatStyle.Flat;
             BtnCountVowels.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            BtnCountVowels.ForeColor = Color.White;
+            BtnCountVowels.ForeColor = Color.Green;
             BtnCountVowels.Location = new Point(146, 292);
             BtnCountVowels.Name = "BtnCountVowels";
             BtnCountVowels.Size = new Size(289, 54);
@@ -171,6 +172,7 @@
             BtnCountVowels.TabIndex = 8;
             BtnCountVowels.Text = "Contar Vocales";
             BtnCountVowels.UseVisualStyleBackColor = false;
+            BtnCountVowels.Click += BtnCountVowels_Click;
             // 
             // roundedPanel2
             // 
@@ -192,6 +194,7 @@
             LblResultado.Size = new Size(98, 22);
             LblResultado.TabIndex = 10;
             LblResultado.Text = "Resultado";
+            LblResultado.Visible = false;
             // 
             // FrmCountVowels
             // 
@@ -202,7 +205,7 @@
             Controls.Add(pictureBox2);
             Controls.Add(pictureBox1);
             Name = "FrmCountVowels";
-            Text = "Form1";
+            Text = "Contador de vocales";
             Load += Form1_Load;
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             ((System.ComponentModel.ISupportInitialize)pictureBox2).EndInit();
